@@ -54,7 +54,7 @@ final class CompatibilityFilterExtension extends AbstractExtension
      *
      * @param array<string, string|null> $overrides
      *
-     * @return array<string, mixed>
+     * @return array<array-key, mixed>
      */
     public function listingQuery(array $overrides): array
     {
@@ -64,7 +64,7 @@ final class CompatibilityFilterExtension extends AbstractExtension
     /**
      * @param array<string, string|null> $overrides
      *
-     * @return array<string, mixed>
+     * @return array<array-key, mixed>
      */
     private function query(array $overrides): array
     {
