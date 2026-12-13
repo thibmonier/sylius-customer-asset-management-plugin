@@ -33,7 +33,7 @@ final class EquipmentShowTest extends WebTestCase
         $asset = $this->catalog()->asset($customer, $model, 'Lyon Truck');
         $this->loginShopUser($customer);
 
-        $crawler = $this->client->request('GET', $this->shopUrl('/account/equipment/' . $asset->getId()));
+        $this->client->request('GET', $this->shopUrl('/account/equipment/' . $asset->getId()));
 
         self::assertResponseIsSuccessful();
         // A block hooked under the documented name (the probe of the test application) is rendered with the context.
